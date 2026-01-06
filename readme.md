@@ -1,28 +1,29 @@
-# Student Management System (Django)
+This project is a Django Full Stack Employee Management System developed using Python, Django, and MySQL.
+The application allows users to add, view, update, and delete employee records through a user-friendly interface.
+Django ORM is used for database operations, and the Django Admin Panel is integrated for backend management.
 
-This is a full-stack Student Management System built using Django and MySQL.
+The project follows the Django MVT (Model–View–Template) architecture and demonstrates real-world CRUD functionality with a relational database.
 
-## Features
-- Add student details
-- View students
-- Update student details
-- Delete students
-- Admin panel using Django Admin
+Features
 
-## Tech Stack
-- Backend: Python, Django
-- Database: MySQL
-- Frontend: HTML, CSS
+Add new employees
 
-## How to Run
-1. Clone the repository
-2. Install dependencies  
-   `pip install django mysqlclient`
-3. Configure MySQL database in `settings.py`
-4. Run migrations  
-   `python manage.py makemigrations`  
-   `python manage.py migrate`
-5. Start server  
-   `python manage.py runserver`
+View employee details in tabular format
 
-This project demonstrates Django MVT architecture and CRUD operations.
+Update employee information
+
+Delete employee records
+
+Admin panel for backend management
+
+Home page navigation
+
+Tech Stack
+
+Backend: Python, Django
+
+Frontend: HTML, CSS
+
+Database: MySQL
+
+Architecture: Django MVT
