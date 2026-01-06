@@ -1,8 +1,0 @@
-{% for s in students %}
-<p>
- {{ s.name }} - {{ s.email }}
- | <a href="/update/{{ s.id }}">Edit</a>
- <a href="/delete/{{ s.id }}">Delete</a>
-
-</p>
-{% endfor %}

@@ -18,6 +18,6 @@ from django.contrib import admin   # ✅ ADD THIS LINE
 from django.urls import path, include
 
 urlpatterns = [
-    path('', include('student.urls')),
+    path('', include('Employee.urls')),
     path('admin/', admin.site.urls),
 ]
